@@ -58,6 +58,7 @@ markers:
       ', id: KR3k0003_WYG_015-bkkkrnewl11}
   - {type: line-break, offset: 123, content: '', id: KR3k0003_WYG_015-1b03}
   - {type: punctuation, offset: 132, content: (, id: KR3k0003_WYG_015-bkkpn1}
+  - {type: voice, offset: 132, length: 40, name: note, id: n1}
   - {type: punctuation, offset: 144, content: /, id: KR3k0003_WYG_015-bkkpn2}
   - {type: punctuation, offset: 156, content: ), id: KR3k0003_WYG_015-bkkpn3}
   - {type: 'kr:newline', offset: 156, content: '
@@ -108,6 +109,7 @@ markers:
       ', id: KR3k0003_WYG_015-bkkkrnewl22}
   - {type: line-break, offset: 336, content: '', id: KR3k0003_WYG_015-2a05}
   - {type: punctuation, offset: 353, content: (, id: KR3k0003_WYG_015-bkkpn7}
+  - {type: voice, offset: 353, length: 35, name: note, id: n2}
   - {type: punctuation, offset: 357, content: /, id: KR3k0003_WYG_015-bkkpn8}
   - {type: punctuation, offset: 361, content: ), id: KR3k0003_WYG_015-bkkpn9}
   - {type: 'kr:newline', offset: 361, content: '
@@ -122,6 +124,7 @@ markers:
       ', id: KR3k0003_WYG_015-bkkkrnewl24}
   - {type: line-break, offset: 395, content: '', id: KR3k0003_WYG_015-2a07}
   - {type: punctuation, offset: 411, content: (, id: KR3k0003_WYG_015-bkkpn13}
+  - {type: voice, offset: 411, length: 23, name: note, id: n3}
   - {type: punctuation, offset: 416, content: /, id: KR3k0003_WYG_015-bkkpn14}
   - {type: punctuation, offset: 421, content: ), id: KR3k0003_WYG_015-bkkpn15}
   - {type: 'kr:newline', offset: 421, content: '
@@ -148,6 +151,7 @@ markers:
       ', id: KR3k0003_WYG_015-bkkkrnewl29}
   - {type: line-break, offset: 478, content: '', id: KR3k0003_WYG_015-2b03}
   - {type: punctuation, offset: 491, content: (, id: KR3k0003_WYG_015-bkkpn19}
+  - {type: voice, offset: 491, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 493, content: /, id: KR3k0003_WYG_015-bkkpn20}
   - {type: punctuation, offset: 494, content: ), id: KR3k0003_WYG_015-bkkpn21}
   - {type: 'kr:newline', offset: 494, content: '
@@ -1914,4 +1918,4 @@ markers:
 
       ', id: KR3k0003_WYG_015-bkkkrnewl467}
   back: []
-hash: sha256:909a309c0ec6101bb0978e3d8100240ef3ad686b6b78c3a956ca4728ec617cc1
+hash: sha256:9f69daaf95706d107fffbeaeec64f2a59f4d6ab88f02c7bdb73e3fdb7fca62d6
